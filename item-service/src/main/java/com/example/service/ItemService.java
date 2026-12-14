@@ -76,7 +76,9 @@ public List<ItemResponseDto> GetData(
             })
             .filter(dto -> dto != null)
             .sorted((a, b) ->
-                    Double.compare(a.getPrice(), b.getPrice()))
+        Double.compare(
+                a.getDistance(),
+                b.getDistance()))
             .toList();
 }
 
