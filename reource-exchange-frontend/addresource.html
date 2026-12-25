@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Resource</title>
+<link rel="stylesheet" href="addresource.css">
+</head>
+
+<body>
+
+<div class="resource-container">
+
+<h2>Add Resource</h2>
+
+<label>Item Name</label>
+<input type="text" id="itemName" placeholder="Enter item name">
+
+<label>Price</label>
+<input type="number" id="price" placeholder="Enter price">
+
+<label>Description</label>
+<textarea id="description" placeholder="Enter description"></textarea>
+
+<label>Location</label>
+<input type="text" id="location" placeholder="Enter location">
+
+<button class="add-btn">Add Resource</button>
+
+<button class="back-btn" onclick="goBack()">Back</button>
+
+</div>
+
+<script>
+
+function goBack(){
+window.location.href="mainpage.html";
+}
+
+</script>
+
+</body>
+</html>

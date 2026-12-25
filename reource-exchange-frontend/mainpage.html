@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Resource Exchange</title>
+
+<link rel="stylesheet" href="mainpage.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-box"></i> Resource Exchange
+</div>
+
+<div class="search-container">
+<input type="text" id="searchInput"
+placeholder="Search resources..."
+onkeypress="handleSearch(event)">
+<i class="fa-solid fa-magnifying-glass"></i>
+</div>
+
+<div class="menu-icon" onclick="toggleMenu()">
+<i class="fa-solid fa-bars"></i>
+</div>
+
+</nav>
+
+
+<!-- SIDE MENU -->
+<div id="sideMenu" class="side-menu">
+
+<div class="menu-header">
+<h3>Menu</h3>
+</div>
+
+<ul>
+
+<li onclick="openProfile()">
+<i class="fa-solid fa-user"></i> Profile
+</li>
+
+<li onclick="openAddResource()">
+<i class="fa-solid fa-plus"></i> Add Resource
+</li>
+
+<li onclick="openMyItems()">My Items</li>
+
+<li onclick="logout()">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</li>
+
+
+</ul>
+
+</div>
+
+<div id="overlay" onclick="closeMenu()"></div>
+
+
+<!-- HERO -->
+<section class="hero">
+
+<h1>Find. Share. Exchange.</h1>
+
+<p>
+Turn unused items into useful resources.  
+Discover helpful things around you and build a smarter community.
+</p>
+
+<button onclick="openAddResource()" class="hero-btn">
+<i class="fa-solid fa-plus"></i> Add Resource
+</button>
+
+</section>
+
+
+<!-- CATEGORIES -->
+<section class="categories">
+
+<h2>Popular Categories</h2>
+
+<div class="category-container">
+
+<div class="category">
+<i class="fa-solid fa-bottle-water"></i>
+<p>Bottles</p>
+</div>
+
+<div class="category">
+<i class="fa-solid fa-laptop"></i>
+<p>Electronics</p>
+</div>
+
+<div class="category">
+<i class="fa-solid fa-book"></i>
+<p>Books</p>
+</div>
+
+<div class="category">
+<i class="fa-solid fa-baseball-bat-ball"></i>
+<p>Sports</p>
+</div>
+
+<div class="category">
+<i class="fa-solid fa-calculator"></i>
+<p>Stationery</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- DASHBOARD -->
+<section class="dashboard">
+
+<h2>Available Resources</h2>
+
+<div class="cards">
+
+<div class="card" onclick="openItem('Bottle')">
+<h3>Water Bottle</h3>
+<p>Owner: Rahul</p>
+<p>Location: kukatpally</p>
+<p>Price: ₹50</p>
+</div>
+
+<div class="card" onclick="openItem('Laptop Charger')">
+<h3>Laptop Charger</h3>
+<p>Owner: Kiran</p>
+<p>Location: v.v.nagar</p>
+<p>Price: ₹200</p>
+</div>
+
+<div class="card" onclick="openItem('Calculator')">
+<h3>Scientific Calculator</h3>
+<p>Owner: Sneha</p>
+<p>Location: kbhp</p>
+<p>Price: ₹150</p>
+</div>
+
+<div class="card" onclick="openItem('Cricket Bat')">
+<h3>Cricket Bat</h3>
+<p>Owner: Arjun</p>
+<p>Location: kukatpally metro</p>
+<p>Price: ₹500</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+<section class="how">
+
+<h2>How Resource Exchange Works</h2>
+
+<div class="steps">
+
+<div class="step">
+<i class="fa-solid fa-location-dot"></i>
+<h3>Find Items Nearby</h3>
+<p>Explore resources shared by people around you.</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-comments"></i>
+<h3>Connect with Owner</h3>
+<p>Chat or contact the owner easily.</p>
+</div>
+
+<div class="step">
+<i class="fa-solid fa-recycle"></i>
+<h3>Reuse & Share</h3>
+<p>Reduce waste and help your community.</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- MY ITEMS PANEL -->
+
+<div id="myItemsPanel" class="my-items-panel">
+
+<div class="panel-header">
+<h2>My Items</h2>
+<button onclick="closeMyItems()">✖</button>
+</div>
+
+<div class="items-list" id="itemsList">
+
+<div class="item-card">
+
+<h3>Old Laptop</h3>
+<p>Category: Electronics</p>
+<p>Status: <span class="available">Available</span></p>
+
+<div class="item-buttons">
+<button class="edit-btn" onclick="editItem(this)">Edit</button>
+<button class="delete-btn" onclick="deleteItem(this)">Delete</button>
+</div>
+
+</div>
+
+<div class="item-card">
+
+<h3>Water Bottles</h3>
+<p>Category: Bottles</p>
+<p>Status: <span class="sold">Sold</span></p>
+
+<div class="item-buttons">
+<button class="edit-btn" onclick="editItem(this)">Edit</button>
+<button class="delete-btn" onclick="deleteItem(this)">Delete</button>
+</div>
+
+</div>
+
+</div>
+
+</div>
+<!-- FOOTER -->
+<footer class="footer">
+
+<p>© 2026 Resource Exchange</p>
+
+<p>Connecting communities through sharing.</p>
+
+</footer>
+
+
+<script src="mainpage.js"></script>
+
+
+</div>
+
+</body>
+</html>

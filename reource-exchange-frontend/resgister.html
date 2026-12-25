@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Create Account</title>
+<link rel="stylesheet" href="register.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1 class="title">CREATE ACCOUNT</h1>
+
+<form id="registerForm">
+
+<input type="text" id="firstName" placeholder="First Name" required>
+<input type="text" id="middleName" placeholder="Middle Name">
+<input type="text" id="lastName" placeholder="Last Name" required>
+
+<!-- Username -->
+<div class="username-container">
+    <input type="text" id="username" placeholder="Username" autocomplete="off" required>
+    <div id="suggestions" class="suggestions-box"></div>
+</div>
+
+<select id="gender" required>
+<option value="">Select Gender</option>
+<option>Male</option>
+<option>Female</option>
+<option>Other</option>
+</select>
+
+<input type="email" id="email" placeholder="Email" required>
+<input type="number" id="age" placeholder="Age" required>
+
+<!-- Custom Calendar DOB -->
+<div class="dob-container">
+    <input type="text" id="dob" placeholder="Select Date of Birth" readonly required>
+    <div id="calendar" class="calendar"></div>
+</div>
+
+<input type="password" id="password" placeholder="Password" required>
+<input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+
+<button type="submit">Register</button>
+
+</form>
+</div>
+
+<!-- Location Modal -->
+<div id="locationModal" class="modal">
+    <div class="modal-content">
+        <div class="map-icons">🌍 🗺️ 📍</div>
+        <p>Allow Location Access?</p>
+        <button onclick="allowLocation()">ALLOW</button>
+        <button onclick="denyLocation()">DENY</button>
+    </div>
+</div>
+<div id="successModal" class="success-modal">
+    <div class="success-content">
+        <h2>Registration Successful!</h2>
+        <p>Your account has been created successfully.</p>
+      <button id="successOkBtn">OK</button>
+    </div>
+</div>
+
+<script src="register.js"></script>
+</body>
+</html>

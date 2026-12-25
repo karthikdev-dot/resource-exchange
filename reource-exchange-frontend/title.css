@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background: linear-gradient(-45deg,#667eea,#764ba2,#ff758c,#ff7eb3);
+    background-size:400% 400%;
+    animation: gradientBG 12s ease infinite;
+}
+
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.container{
+    background: rgba(255,255,255,0.1);
+    padding:50px 70px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-size:3rem;
+    letter-spacing:4px;
+    transform:scale(0.3);
+    opacity:0;
+    animation:zoomIn 1.8s ease-out forwards;
+}
+
+@keyframes zoomIn{
+    0%{
+        transform:scale(0.3);
+        opacity:0;
+    }
+    100%{
+        transform:scale(1);
+        opacity:1;
+    }
+}
+
+.subtitle{
+    margin-top:15px;
+    font-size:1rem;
+    letter-spacing:2px;
+    font-style:italic;
+    opacity:0;
+    animation:fadeIn 2s ease forwards;
+    animation-delay:1.5s;
+}
+
+.buttons{
+    margin-top:30px;
+    opacity:0;
+    animation:fadeIn 2s ease forwards;
+    animation-delay:2.3s;
+}
+
+@keyframes fadeIn{
+    from{opacity:0;}
+    to{opacity:1;}
+}
+
+button{
+    padding:10px 30px;
+    font-size:0.9rem;
+    background:white;
+    color:#333;
+    border:none;
+    cursor:pointer;
+    border-radius:30px;
+    letter-spacing:2px;
+    transition:0.3s ease;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+.create-account{
+    margin-top:15px;
+    font-size:0.9rem;
+}
+
+.create-account a{
+    color:#fff;
+    text-decoration:underline;
+}
+
+.create-account a:hover{
+    color:#ffd;
+}
